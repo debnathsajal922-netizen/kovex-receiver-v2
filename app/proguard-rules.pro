@@ -1,0 +1,2 @@
+-keep class com.kovex.receiver.** { *; }
+-keep class org.eclipse.paho.** { *; }

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kovex Receiver</string>
+    <string name="rx_subtitle">यूनिवर्सल स्मार्ट टीवी और मोबाइल रिसीवर</string>
+    <string name="lang_btn">भाषा</string>
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="internet_mode_switch">इंटरनेट मोड (रिमोट कंट्रोल)</string>
+    <string name="new_code_btn">नया कोड</string>
+    <string name="setup_controls">अनुमतियां और सेटअप (एक बार)</string>
+    <string name="bt_discoverable_btn">ब्लूटूथ दृश्यमान करें (5 मिनट)</string>
+    <string name="enable_accessibility_btn">1. रिमोट कंट्रोल (Accessibility)</string>
+    <string name="enable_overlay_btn">2. स्क्रीन ओवरले (कर्सर, डिमर, लॉक)</string>
+    <string name="enable_screen_share_btn">3. लाइव स्क्रीन प्रीव्यू चालू करें</string>
+    <string name="enable_usage_btn">4. टीवी उपयोग इतिहास (Usage)</string>
+    <string name="accessibility_label">Kovex रिमोट कंट्रोल</string>
+    <string name="accessibility_desc">Kovex Remote को नेविगेट, स्वाइप और क्लिक की अनुमति देता है।</string>
+    <string name="about_dev">निर्माता: SAJAL DEBNATH</string>
+    <string name="about_support">सपोर्ट: debnathsajal922@gmail.com</string>
+</resources>

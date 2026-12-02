@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kovex Receiver</string>
+    <string name="rx_subtitle">সকল স্মার্ট টিভি ও মোবাইল রিসিভার</string>
+    <string name="lang_btn">ভাষা</string>
+    <string name="choose_language">ভাষা বেছে নিন</string>
+    <string name="internet_mode_switch">ইন্টারনেট মোড (দূর থেকে কন্ট্রোল)</string>
+    <string name="new_code_btn">নতুন কোড</string>
+    <string name="setup_controls">পারমিশন ও সেটআপ (একবার)</string>
+    <string name="bt_discoverable_btn">ব্লুটুথ দৃশ্যমান করুন (৫ মিনিট)</string>
+    <string name="enable_accessibility_btn">১. রিমোট কন্ট্রোল (Accessibility)</string>
+    <string name="enable_overlay_btn">২. ওভারলে (কার্সর, ডিমার, লক)</string>
+    <string name="enable_screen_share_btn">৩. লাইভ স্ক্রিন প্রিভিউ চালু করুন</string>
+    <string name="enable_usage_btn">৪. টিভি ব্যবহারের হিসাব (Usage)</string>
+    <string name="accessibility_label">Kovex রিমোট কন্ট্রোল</string>
+    <string name="accessibility_desc">Kovex Remote-কে এই ডিভাইসে নেভিগেট, সোয়াইপ ও ক্লিক করার অনুমতি দেয়।</string>
+    <string name="about_dev">নির্মাতা: SAJAL DEBNATH</string>
+    <string name="about_support">সাপোর্ট: debnathsajal922@gmail.com</string>
+</resources>

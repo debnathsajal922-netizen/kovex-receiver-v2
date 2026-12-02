@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kovex Receiver</string>
+    <string name="rx_subtitle">Universal Smart TV &amp; Mobile Receiver</string>
+    <string name="lang_btn">भाषा</string>
+    <string name="choose_language">भाषा निवडा</string>
+    <string name="internet_mode_switch">इंटरनेट मोड</string>
+    <string name="new_code_btn">नवीन कोड</string>
+    <string name="setup_controls">Permissions &amp; Setup (1-Time)</string>
+    <string name="bt_discoverable_btn">Make Bluetooth Visible (5 min)</string>
+    <string name="enable_accessibility_btn">1. Remote Control (Accessibility)</string>
+    <string name="enable_overlay_btn">2. Screen Overlay (Cursor, Dimmer, Lock)</string>
+    <string name="enable_screen_share_btn">3. Live Screen Preview (Start Share)</string>
+    <string name="enable_usage_btn">4. TV Usage History Access</string>
+    <string name="accessibility_label">Kovex Remote Control</string>
+    <string name="accessibility_desc">Allows Kovex Remote to navigate, swipe, click, and type on this device.</string>
+    <string name="about_dev">Developed by: SAJAL DEBNATH</string>
+    <string name="about_support">Support: debnathsajal922@gmail.com</string>
+</resources>

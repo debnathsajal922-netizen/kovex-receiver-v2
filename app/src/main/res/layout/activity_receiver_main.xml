@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_canvas"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:src="@drawable/ic_kovex_receiver" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_name"
+                    android:textColor="@color/text_primary"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rx_subtitle"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:background="@drawable/tv_focus_btn"
+                android:focusable="true"
+                android:maxLines="1"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/lang_btn"
+                android:textAllCaps="false"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- CONNECTION & PERMISSION STATUS CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/card_glass"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:id="@+id/tvBtStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bluetooth: Ready" android:textColor="@color/accent_cyan" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvWifiIp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Wi-Fi: Ready" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/tvCloudStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Internet Mode: OFF" android:textColor="@color/text_secondary" android:textSize="13sp" />
+            <TextView android:id="@+id/tvPermBadges" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Accessibility: OFF  •  Overlay: OFF  •  Screen: OFF" android:textColor="@color/status_amber" android:textSize="13sp" android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/boxInternetSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/tv_focus_switch_box"
+                android:focusable="true"
+                android:paddingStart="14dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="6dp">
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchInternetMode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:focusable="false"
+                    android:text="@string/internet_mode_switch"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- QR CODE & ROOM ID / PIN CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/card_glass"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/ivQrCode"
+                android:layout_width="112dp"
+                android:layout_height="112dp"
+                android:background="#FFFFFF"
+                android:padding="5dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView android:id="@+id/tvRoomId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Room ID: KVX-0000-0000" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvPin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="PIN: 000000" android:textColor="@color/accent_cyan" android:textSize="16sp" android:textStyle="bold" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnNewCode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/tv_focus_btn"
+                    android:focusable="true"
+                    android:maxLines="1"
+                    android:paddingStart="18dp"
+                    android:paddingEnd="18dp"
+                    android:text="@string/new_code_btn"
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- PERMISSIONS & SETUP BUTTONS (Bright White Focus Glow on TV Remote!) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/card_glass"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setup_controls" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnMakeDiscoverable" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp" android:background="@drawable/tv_focus_btn" android:focusable="true" android:maxLines="1" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="@string/bt_discoverable_btn" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnEnableAccessibility" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/tv_focus_btn" android:focusable="true" android:maxLines="1" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="@string/enable_accessibility_btn" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnEnableOverlay" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/tv_focus_btn" android:focusable="true" android:maxLines="1" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="@string/enable_overlay_btn" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnEnableScreenShare" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/tv_focus_btn" android:focusable="true" android:maxLines="1" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="@string/enable_screen_share_btn" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnEnableUsage" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/tv_focus_btn" android:focusable="true" android:maxLines="1" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="@string/enable_usage_btn" android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- ABOUT / DEVELOPER CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/card_glass"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kovex Receiver • v2.0.0 • Kovex Studio" android:textColor="@color/accent_cyan" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/about_dev" android:textColor="@color/text_primary" android:textSize="13sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="@string/about_support" android:textColor="@color/text_secondary" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
